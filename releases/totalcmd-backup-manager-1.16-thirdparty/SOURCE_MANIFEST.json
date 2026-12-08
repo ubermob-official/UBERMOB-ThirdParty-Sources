@@ -1,0 +1,108 @@
+{
+ "repository": "UBERMOB-ThirdParty-Sources",
+ "release_tag": "totalcmd-backup-manager-1.16-thirdparty",
+ "release_title": "TotalCmd Backup Manager 1.16 - Third-Party Corresponding Sources",
+ "program": "TotalCmd Backup Manager",
+ "program_version": "1.16",
+ "public_build_file_version": "1.16.0.2",
+ "publisher": "UBERMOB",
+ "website": "https://ubermob.com",
+ "support_email": "support@ubermob.com",
+ "public_package": {
+  "file": "TotalCmdBackupManager_1.16_Public_Portable.zip",
+  "file_version": "1.16.0.2",
+  "exe_sha256": "AEE98EFFF2A520D739BB6B46672E27EEA6EEC6FE16B9EEDE32D137F8AEC639E9"
+ },
+ "components": [
+  {
+   "archive": "qtbase-everywhere-src-6.10.1.tar.xz",
+   "component": "Qt Base 6.10.1",
+   "version": "6.10.1",
+   "size": 50234516,
+   "sha256": "5A6226F7E23DB51FDC3223121EBA53F3F5447CF0CC4D6CB82A3A2DF7A65D265D",
+   "official_download": "https://download.qt.io/official_releases/qt/6.10/6.10.1/submodules/qtbase-everywhere-src-6.10.1.tar.xz",
+   "official_sha256_matched": true,
+   "covers_files_in_public_package": "Qt6Core.dll, Qt6Gui.dll, Qt6Widgets.dll; plugins platforms/qwindows, qdirect2d, qminimal, qoffscreen; styles/qmodernwindowsstyle; imageformats/qgif, qico, qjpeg",
+   "license": "LGPL-3.0-only (Qt open source option; third-party parts under their own licenses, see LICENSES/ and qt_attribution.json in the archive)",
+   "modified_by_ubermob": false
+  },
+  {
+   "archive": "qtsvg-everywhere-src-6.10.1.tar.xz",
+   "component": "Qt SVG 6.10.1",
+   "version": "6.10.1",
+   "size": 2613980,
+   "sha256": "C02F355A58F3BBCF404A628BF488B6AEB2D84A94C269AFDB86F6E529343AB01F",
+   "official_download": "https://download.qt.io/official_releases/qt/6.10/6.10.1/submodules/qtsvg-everywhere-src-6.10.1.tar.xz",
+   "official_sha256_matched": true,
+   "covers_files_in_public_package": "Qt6Svg.dll; plugins iconengines/qsvgicon, imageformats/qsvg",
+   "license": "LGPL-3.0-only (Qt open source option)",
+   "modified_by_ubermob": false
+  },
+  {
+   "archive": "qtimageformats-everywhere-src-6.10.1.tar.xz",
+   "component": "Qt Image Formats 6.10.1",
+   "version": "6.10.1",
+   "size": 2032448,
+   "sha256": "498EABDF2381DB96F808942B3E3C765F6360FE6C0E9961F0A45FF7A4C68D7A72",
+   "official_download": "https://download.qt.io/official_releases/qt/6.10/6.10.1/submodules/qtimageformats-everywhere-src-6.10.1.tar.xz",
+   "official_sha256_matched": true,
+   "covers_files_in_public_package": "plugins imageformats/qicns, qtga, qtiff, qwbmp, qwebp",
+   "license": "LGPL-3.0-only (Qt open source option; libtiff, libwebp under their own licenses)",
+   "modified_by_ubermob": false
+  },
+  {
+   "archive": "qttranslations-everywhere-src-6.10.1.tar.xz",
+   "component": "Qt Translations 6.10.1",
+   "version": "6.10.1",
+   "size": 1626252,
+   "sha256": "8E49A2DF88A12C376A479AE7BD272A91CF57EBB4E7C0CF7341B3565DF99D2314",
+   "official_download": "https://download.qt.io/official_releases/qt/6.10/6.10.1/submodules/qttranslations-everywhere-src-6.10.1.tar.xz",
+   "official_sha256_matched": true,
+   "covers_files_in_public_package": "translations/qtbase_ko.qm, qt_ko.qm",
+   "license": "LGPL-3.0-only (Qt open source option)",
+   "modified_by_ubermob": false
+  },
+  {
+   "archive": "pyside-setup-everywhere-src-6.10.1.tar.xz",
+   "component": "Qt for Python (PySide6 / Shiboken6) 6.10.1",
+   "version": "6.10.1",
+   "size": 17746968,
+   "sha256": "FD54F40853D61DFD845DBB40D4F89FBD63DF5ED341B3D9A2C77BB5C947A0A838",
+   "official_download": "https://download.qt.io/official_releases/QtForPython/pyside6/PySide6-6.10.1-src/pyside-setup-everywhere-src-6.10.1.tar.xz",
+   "official_sha256_matched": true,
+   "covers_files_in_public_package": "PySide6/pyside6.abi3.dll, QtCore.pyd, QtGui.pyd, QtWidgets.pyd, __init__.py; shiboken6/shiboken6.abi3.dll, Shiboken.pyd, __init__.py",
+   "license": "LGPL-3.0-only (Qt for Python open source option; parts under other licenses, see LICENSES/ in the archive)",
+   "modified_by_ubermob": false
+  }
+ ],
+ "binary_origin": {
+  "note": "Qt and Qt for Python binaries in the public package are the unmodified files of these official PyPI wheels: all 30 files under _internal/PySide6 and _internal/shiboken6 other than the Microsoft Visual C++ runtime match the wheel RECORD hashes. The 8 Microsoft runtime files in these folders (MSVCP140*.dll, VCRUNTIME140*.dll) are not taken from the wheels; they are unmodified Visual Studio 2022 redistributable files (see THIRD_PARTY_NOTICES.txt in the package).",
+  "wheels": {
+   "pyside6_essentials-6.10.1-cp39-abi3-win_amd64.whl": {
+    "sha256": "9555A48E8F0ACF63FC6A23C250808DB841B28A66ED6AD89EE0E4DF7628752674",
+    "size": 74491180,
+    "pypi_url": "https://files.pythonhosted.org/packages/1e/64/a8df6333de8ccbf3a320e1346ca30d0f314840aff5e3db9b4b66bf38e26c/pyside6_essentials-6.10.1-cp39-abi3-win_amd64.whl"
+   },
+   "shiboken6-6.10.1-cp39-abi3-win_amd64.whl": {
+    "sha256": "C1601D3CDA1FA32779B141663873741B54E797CB0328458D7466281F117B0A4E",
+    "size": 1234704,
+    "pypi_url": "https://files.pythonhosted.org/packages/cf/a6/8c65ee0fa5e172ebcca03246b1bc3bd96cdaf1d60537316648536b7072a5/shiboken6-6.10.1-cp39-abi3-win_amd64.whl"
+   }
+  }
+ },
+ "not_included_here": "TotalCmd Backup Manager's own program code (not published; see the program's LICENSE). Python (PSF), psutil (BSD-3-Clause), PyInstaller bootloader (GPL-2.0-or-later with bootloader exception), Mesa llvmpipe opengl32sw.dll (MIT) and Microsoft Visual C++ runtime: no source distribution required; their notices are in THIRD_PARTY_NOTICES.txt of the program package.",
+ "other_files": {
+  "LGPL-3.0-only.txt": {
+   "size": 7651,
+   "sha256": "DA7EABB7BAFDF7D3AE5E9F223AA5BDC1EECE45AC569DC21B3B037520B4464768"
+  },
+  "GPL-3.0-only.txt": {
+   "size": 35147,
+   "sha256": "8CEB4B9EE5ADEDDE47B31E975C1D90C73AD27B6B165A1DCD80C7C545EB65B903"
+  },
+  "QT_LIBRARY_REPLACEMENT.txt": {
+   "size": 8867,
+   "sha256": "B2B008A9A54C409DA45433011B4352A78067E25A65E3D7449C8C942236E8A10C"
+  }
+ }
+}
